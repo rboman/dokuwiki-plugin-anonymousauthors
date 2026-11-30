@@ -2,5 +2,5 @@ base   anonymousauthors
 author Romain Boman
 date   2026-11-30
 name   Anonymous Author Labels
-desc   Show recorded author identifiers to anonymous readers without an authentication backend lookup.
+desc   Hide author identifiers from signed-out readers and keep only the modification date in the stock template footer.
 url    https://github.com/rboman/dokuwiki-plugin-anonymousauthors
